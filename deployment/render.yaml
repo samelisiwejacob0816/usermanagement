@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: usermanagement
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    envVars:
+      - key: JAVA_OPTS  
+        value: -Xmx512m -Xms256m
+      - key: SPRING_PROFILES_ACTIVE
+        value: production
+    autoDeploy: true

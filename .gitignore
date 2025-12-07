@@ -1,0 +1,16 @@
+# Java 
+*.class 
+*.log 
+ECHO is on.
+# Maven 
+target/ 
+ECHO is on.
+# IDE 
+.idea/ 
+*.iml 
+ECHO is on.
+# Database credentials 
+ECHO is on.
+# OS files 
+.DS_Store 
+Thumbs.db 
